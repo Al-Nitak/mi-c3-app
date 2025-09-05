@@ -1,12 +1,90 @@
-# React + Vite
+# 🌟 Star Wars Universe App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern React application that displays Star Wars characters and their vehicles with an interactive map, built with React, Redux Toolkit, and Material-UI.
 
-Currently, two official plugins are available:
+## ✨ Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Character Browser**: View Star Wars characters with detailed information
+- **Vehicle Details**: Modal popup showing character vehicles
+- **Interactive Map**: Leaflet map with vehicle markers and popups
+- **Search & Filter**: Real-time character search
+- **Favorites System**: Drag & drop characters to favorites
+- **Dark/Light Theme**: Toggle between themes
+- **Responsive Design**: Works on mobile, tablet, and desktop
 
-## Expanding the ESLint configuration
+## 🚀 Quick Start
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+- Node.js 20.19.0 or higher
+- npm or yarn
+
+### Installation & Setup
+
+1. **Clone and install**
+   ```bash
+   git clone <repository-url>
+   cd Star-wars-universe
+   npm install
+   ```
+
+2. **Start development server**
+   ```bash
+   npm run dev
+   ```
+
+3. **Open browser**
+   Navigate to `http://localhost:5173`
+
+### Available Scripts
+
+```bash
+npm run dev      # Start development server
+npm run build    # Build for production
+npm run preview  # Preview production build
+npm run lint     # Run ESLint
+```
+## 🛠️ Tech Stack
+
+- **React 19.1.1** - Frontend framework
+- **Redux Toolkit** - State management
+- **Material-UI v7** - UI components
+- **Leaflet** - Interactive maps
+- **Vite** - Build tool
+
+## 📁 Project Structure
+
+```
+src/
+├── components/          # React components
+├── store/              # Redux store and slices
+├── services/           # API services
+├── theme/              # Theme configuration
+└── App.jsx            # Main application
+```
+
+## 🚀 Deployment
+
+Build for production:
+```bash
+npm run build
+```
+
+Deploy to any static hosting service:
+- Vercel
+- Netlify
+- GitHub Pages
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Submit a pull request
+
+## 📄 License
+
+MIT License
+
+---
+
+**May the Force be with you!** ⚡
