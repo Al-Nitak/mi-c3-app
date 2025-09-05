@@ -1,42 +1,135 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+/* Custom styles for Star Wars Universe App */
+
+/* Smooth transitions for all interactive elements */
+* {
+  transition: all 0.2s ease-in-out;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* Dark theme scrollbar */
+[data-mui-color-scheme="dark"] ::-webkit-scrollbar-track {
+  background: #2d2d2d;
+}
+
+[data-mui-color-scheme="dark"] ::-webkit-scrollbar-thumb {
+  background: #666;
+}
+
+[data-mui-color-scheme="dark"] ::-webkit-scrollbar-thumb:hover {
+  background: #888;
+}
+
+/* Character card hover effects */
+.character-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.character-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Favorites widget drop zone */
+.favorites-drop-zone {
+  transition: all 0.3s ease;
+}
+
+.favorites-drop-zone.dragover {
+  background-color: rgba(25, 118, 210, 0.1);
+  border-color: #1976d2;
+  transform: scale(1.02);
+}
+
+/* Vehicle modal animations */
+.vehicle-card {
+  transition: all 0.3s ease;
+}
+
+.vehicle-card:hover {
+  transform: translateY(-2px);
+}
+
+/* Search bar focus effects */
+.search-bar-focused {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Responsive breakpoints */
+@media (max-width: 600px) {
+  .mobile-hidden {
+    display: none !important;
   }
-  to {
-    transform: rotate(360deg);
+}
+
+@media (min-width: 601px) and (max-width: 960px) {
+  .tablet-hidden {
+    display: none !important;
   }
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
+@media (min-width: 961px) {
+  .desktop-hidden {
+    display: none !important;
   }
 }
 
-.card {
-  padding: 2em;
+/* Loading animation */
+@keyframes pulse {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
 }
 
-.read-the-docs {
-  color: #888;
+.loading-pulse {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* Star Wars theme colors */
+.star-wars-primary {
+  color: #ffd700;
+}
+
+.star-wars-secondary {
+  color: #c41e3a;
+}
+
+.star-wars-accent {
+  color: #00bfff;
+}
+
+/* Map styles */
+.leaflet-container {
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 8px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.leaflet-popup-tip {
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
 }
